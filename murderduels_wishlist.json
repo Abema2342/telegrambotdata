@@ -394,6 +394,11 @@
       "item": "knife-lunaris",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "revolver-solaris",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
