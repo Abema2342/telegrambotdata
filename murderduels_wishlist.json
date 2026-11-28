@@ -389,6 +389,11 @@
       "item": "knife-ghostwalker",
       "finisher": "finisher-ghostwalker",
       "quantity": 1
+    },
+    {
+      "item": "knife-lunaris",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
