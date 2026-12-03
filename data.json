@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03T08:56:38+03:00",
+  "last_updated": "2026-12-03T09:01:40+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 102,
-      "last_message": "2026-12-03T08:56:37+03:00"
+      "requests": 106,
+      "last_message": "2026-12-03T08:56:59+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
@@ -23,46 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 125,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "9 3",
-      "time": "2026-10-08T17:34:53+03:00"
-    },
-    {
-      "id": 126,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "9 4",
-      "time": "2026-10-08T17:34:56+03:00"
-    },
-    {
-      "id": 127,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "9 5",
-      "time": "2026-10-08T17:34:57+03:00"
-    },
-    {
-      "id": 128,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "Геометрия",
-      "time": "2026-10-08T20:19:54+03:00"
-    },
-    {
-      "id": 129,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "55",
-      "time": "2026-10-08T20:19:57+03:00"
-    },
     {
       "id": 130,
       "user_id": 6706322460,
@@ -4022,6 +3982,46 @@
       "first_name": "#freemissed @RUBUP",
       "text": "Алгебра",
       "time": "2026-12-03T08:56:37+03:00"
+    },
+    {
+      "id": 625,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "Activity Book 1",
+      "time": "2026-12-03T08:56:43+03:00"
+    },
+    {
+      "id": 626,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "65",
+      "time": "2026-12-03T08:56:46+03:00"
+    },
+    {
+      "id": 627,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "66",
+      "time": "2026-12-03T08:56:58+03:00"
+    },
+    {
+      "id": 628,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "67",
+      "time": "2026-12-03T08:56:58+03:00"
+    },
+    {
+      "id": 629,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "68",
+      "time": "2026-12-03T08:56:59+03:00"
     }
   ],
   "admins": [
