@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04T10:21:00+03:00",
+  "last_updated": "2026-12-04T10:26:02+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 106,
-      "last_message": "2026-12-03T08:56:59+03:00"
+      "requests": 107,
+      "last_message": "2026-12-04T10:23:09+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
@@ -23,38 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 130,
-      "user_id": 6706322460,
-      "username": "",
-      "first_name": "missed",
-      "text": "56",
-      "time": "2026-10-08T20:23:42+03:00"
-    },
-    {
-      "id": 131,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "максим писюнчик",
-      "time": "2026-10-08T20:28:35+03:00"
-    },
-    {
-      "id": 132,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "а можно химию пж",
-      "time": "2026-10-08T20:28:43+03:00"
-    },
-    {
-      "id": 133,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "химия",
-      "time": "2026-10-08T20:28:49+03:00"
-    },
     {
       "id": 134,
       "user_id": 5621097782,
@@ -4022,6 +3990,38 @@
       "first_name": "#freemissed @RUBUP",
       "text": "68",
       "time": "2026-12-03T08:56:59+03:00"
+    },
+    {
+      "id": 630,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "⬅️ Назад",
+      "time": "2026-12-04T10:23:03+03:00"
+    },
+    {
+      "id": 631,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "📚 ГДЗ",
+      "time": "2026-12-04T10:23:04+03:00"
+    },
+    {
+      "id": 632,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "Русский",
+      "time": "2026-12-04T10:23:05+03:00"
+    },
+    {
+      "id": 633,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "165",
+      "time": "2026-12-04T10:23:09+03:00"
     }
   ],
   "admins": [
