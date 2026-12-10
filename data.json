@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-10T20:16:54+03:00",
+  "last_updated": "2026-12-10T20:20:13+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 110,
-      "last_message": "2026-12-10T20:16:15+03:00"
+      "requests": 114,
+      "last_message": "2026-12-10T20:18:10+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
@@ -23,54 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 302,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
-    {
-      "id": 303,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
-    {
-      "id": 304,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
-    {
-      "id": 305,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
-    {
-      "id": 306,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
-    {
-      "id": 307,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:31+03:00"
-    },
     {
       "id": 308,
       "user_id": 5621097782,
@@ -4022,6 +3974,54 @@
       "first_name": "#freemissed @RUBUP",
       "text": "3",
       "time": "2026-12-10T20:16:15+03:00"
+    },
+    {
+      "id": 802,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 23",
+      "time": "2026-12-10T20:18:01+03:00"
+    },
+    {
+      "id": 803,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:18:03+03:00"
+    },
+    {
+      "id": 804,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "4",
+      "time": "2026-12-10T20:18:05+03:00"
+    },
+    {
+      "id": 805,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "1",
+      "time": "2026-12-10T20:18:07+03:00"
+    },
+    {
+      "id": 806,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 2",
+      "time": "2026-12-10T20:18:10+03:00"
+    },
+    {
+      "id": 807,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:18:10+03:00"
     }
   ],
   "admins": [
