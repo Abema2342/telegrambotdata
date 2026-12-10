@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-10T20:25:39+03:00",
+  "last_updated": "2026-12-10T20:30:42+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 116,
-      "last_message": "2026-12-10T20:20:31+03:00"
+      "requests": 119,
+      "last_message": "2026-12-10T20:26:00+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
       "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
       "banned": false,
-      "requests": 85,
-      "last_message": "2026-12-10T20:25:09+03:00"
+      "requests": 86,
+      "last_message": "2026-12-10T20:30:34+03:00"
     },
     "5225285541": {
       "username": "",
@@ -23,126 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 320,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 321,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:33+03:00"
-    },
-    {
-      "id": 322,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:33+03:00"
-    },
-    {
-      "id": 323,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:36+03:00"
-    },
-    {
-      "id": 324,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:36+03:00"
-    },
-    {
-      "id": 325,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "📚 ГДЗ",
-      "time": "2026-11-15T15:10:43+03:00"
-    },
-    {
-      "id": 326,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "Алгебра",
-      "time": "2026-11-15T15:10:45+03:00"
-    },
-    {
-      "id": 327,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "Глава 1",
-      "time": "2026-11-15T15:10:47+03:00"
-    },
-    {
-      "id": 328,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "254",
-      "time": "2026-11-15T15:12:56+03:00"
-    },
-    {
-      "id": 329,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T19:45:52+03:00"
-    },
-    {
-      "id": 330,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "📚 ГДЗ",
-      "time": "2026-11-15T19:45:53+03:00"
-    },
-    {
-      "id": 331,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "Химия",
-      "time": "2026-11-15T19:45:55+03:00"
-    },
-    {
-      "id": 332,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "§ 17",
-      "time": "2026-11-15T19:45:58+03:00"
-    },
-    {
-      "id": 333,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "4",
-      "time": "2026-11-15T19:46:03+03:00"
-    },
-    {
-      "id": 334,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "§ 16",
-      "time": "2026-11-15T19:51:38+03:00"
-    },
     {
       "id": 335,
       "user_id": 5621097782,
@@ -4022,6 +3902,126 @@
       "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
       "text": "5",
       "time": "2026-12-10T20:25:09+03:00"
+    },
+    {
+      "id": 820,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 3",
+      "time": "2026-12-10T20:25:43+03:00"
+    },
+    {
+      "id": 821,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "📚 ГДЗ",
+      "time": "2026-12-10T20:25:44+03:00"
+    },
+    {
+      "id": 822,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "Химия",
+      "time": "2026-12-10T20:25:46+03:00"
+    },
+    {
+      "id": 823,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 12",
+      "time": "2026-12-10T20:25:47+03:00"
+    },
+    {
+      "id": 824,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "6",
+      "time": "2026-12-10T20:25:49+03:00"
+    },
+    {
+      "id": 825,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "123",
+      "time": "2026-12-10T20:25:52+03:00"
+    },
+    {
+      "id": 826,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 21",
+      "time": "2026-12-10T20:25:56+03:00"
+    },
+    {
+      "id": 827,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:25:57+03:00"
+    },
+    {
+      "id": 828,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 22",
+      "time": "2026-12-10T20:26:00+03:00"
+    },
+    {
+      "id": 829,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:26:00+03:00"
+    },
+    {
+      "id": 830,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "8",
+      "time": "2026-12-10T20:30:26+03:00"
+    },
+    {
+      "id": 831,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "📚 ГДЗ",
+      "time": "2026-12-10T20:30:28+03:00"
+    },
+    {
+      "id": 832,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "Химия",
+      "time": "2026-12-10T20:30:29+03:00"
+    },
+    {
+      "id": 833,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "§ 22",
+      "time": "2026-12-10T20:30:31+03:00"
+    },
+    {
+      "id": 834,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "8",
+      "time": "2026-12-10T20:30:34+03:00"
     }
   ],
   "admins": [
