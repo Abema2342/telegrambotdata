@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-10T20:20:13+03:00",
+  "last_updated": "2026-12-10T20:25:15+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 114,
-      "last_message": "2026-12-10T20:18:10+03:00"
+      "requests": 116,
+      "last_message": "2026-12-10T20:20:31+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
       "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
       "banned": false,
-      "requests": 84,
-      "last_message": "2026-12-10T20:12:23+03:00"
+      "requests": 85,
+      "last_message": "2026-12-10T20:25:09+03:00"
     },
     "5225285541": {
       "username": "",
@@ -23,102 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 308,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 309,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 310,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 311,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 312,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 313,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 314,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 315,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 316,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 317,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 318,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
-    {
-      "id": 319,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-15T15:10:32+03:00"
-    },
     {
       "id": 320,
       "user_id": 5621097782,
@@ -4022,6 +3926,102 @@
       "first_name": "#freemissed @RUBUP",
       "text": "3",
       "time": "2026-12-10T20:18:10+03:00"
+    },
+    {
+      "id": 808,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:20:22+03:00"
+    },
+    {
+      "id": 809,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "📚 ГДЗ",
+      "time": "2026-12-10T20:20:23+03:00"
+    },
+    {
+      "id": 810,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "Химия",
+      "time": "2026-12-10T20:20:24+03:00"
+    },
+    {
+      "id": 811,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 6",
+      "time": "2026-12-10T20:20:25+03:00"
+    },
+    {
+      "id": 812,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:20:26+03:00"
+    },
+    {
+      "id": 813,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "§ 21",
+      "time": "2026-12-10T20:20:30+03:00"
+    },
+    {
+      "id": 814,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "3",
+      "time": "2026-12-10T20:20:31+03:00"
+    },
+    {
+      "id": 815,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "5",
+      "time": "2026-12-10T20:25:02+03:00"
+    },
+    {
+      "id": 816,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "📚 ГДЗ",
+      "time": "2026-12-10T20:25:03+03:00"
+    },
+    {
+      "id": 817,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "Химия",
+      "time": "2026-12-10T20:25:04+03:00"
+    },
+    {
+      "id": 818,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "§ 22",
+      "time": "2026-12-10T20:25:07+03:00"
+    },
+    {
+      "id": 819,
+      "user_id": 5621097782,
+      "username": "Xyalani_kinn",
+      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
+      "text": "5",
+      "time": "2026-12-10T20:25:09+03:00"
     }
   ],
   "admins": [
