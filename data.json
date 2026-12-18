@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T20:50:57+03:00",
+  "last_updated": "2026-12-18T20:56:00+03:00",
   "users": {
     "6706322460": {
       "username": "",
       "first_name": "номер скрыт",
       "banned": false,
-      "requests": 126,
-      "last_message": "2026-12-18T20:47:34+03:00"
+      "requests": 129,
+      "last_message": "2026-12-18T20:52:07+03:00"
     },
     "5621097782": {
       "username": "Xyalani_kinn",
@@ -23,38 +23,6 @@
     }
   },
   "messages": [
-    {
-      "id": 400,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-19T20:22:01+03:00"
-    },
-    {
-      "id": 401,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-19T20:22:01+03:00"
-    },
-    {
-      "id": 402,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-19T20:22:01+03:00"
-    },
-    {
-      "id": 403,
-      "user_id": 5621097782,
-      "username": "Xyalani_kinn",
-      "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
-      "text": "⬅️ Назад",
-      "time": "2026-11-19T20:22:01+03:00"
-    },
     {
       "id": 404,
       "user_id": 5621097782,
@@ -4022,6 +3990,38 @@
       "first_name": "𝔀𝓲𝓽𝓱 𝓵𝓸𝓿𝓮, 𝓪𝓷𝓷𝓪 𝓿𝔂𝓪𝓬𝓱𝓮𝓼𝓵𝓪𝓿𝓸𝓿𝓷𝓪ᶻ 𝘇 𐰁",
       "text": "7",
       "time": "2026-12-18T20:49:33+03:00"
+    },
+    {
+      "id": 900,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "Глава 3",
+      "time": "2026-12-18T20:52:01+03:00"
+    },
+    {
+      "id": 901,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "20",
+      "time": "2026-12-18T20:52:03+03:00"
+    },
+    {
+      "id": 902,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "30",
+      "time": "2026-12-18T20:52:04+03:00"
+    },
+    {
+      "id": 903,
+      "user_id": 6706322460,
+      "username": "loureatus",
+      "first_name": "#freemissed @RUBUP",
+      "text": "40",
+      "time": "2026-12-18T20:52:07+03:00"
     }
   ],
   "admins": [
