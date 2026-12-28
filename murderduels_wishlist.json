@@ -429,6 +429,11 @@
       "item": "knife-cat-axe",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "revolver-cat-shotgun",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
