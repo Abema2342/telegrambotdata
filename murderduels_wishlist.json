@@ -409,6 +409,11 @@
       "item": "knife-cthulhu-karambit",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "knife-white-cat-axe",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
