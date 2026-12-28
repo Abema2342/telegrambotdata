@@ -419,6 +419,11 @@
       "item": "revolver-white-cat-shotgun",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "finisher-white-cat-drop",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
