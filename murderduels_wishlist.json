@@ -444,6 +444,11 @@
       "item": "knife-candy-cane",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "knife-icicle",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
