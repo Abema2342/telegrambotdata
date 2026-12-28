@@ -424,6 +424,11 @@
       "item": "finisher-white-cat-drop",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "knife-cat-axe",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
