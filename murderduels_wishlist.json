@@ -439,6 +439,11 @@
       "item": "revolver-vampire-gunblade",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "knife-candy-cane",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
