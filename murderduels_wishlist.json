@@ -449,6 +449,11 @@
       "item": "knife-icicle",
       "finisher": null,
       "quantity": 1
+    },
+    {
+      "item": "finisher-cat-drop",
+      "finisher": null,
+      "quantity": 1
     }
   ]
 }
